@@ -1,0 +1,6 @@
+{
+  "name": "IRONBYTE",
+  "description": "IRONBYTE by Ashin Varghese — pixelated 3D tactical survival FPS featuring Story Mode, 6 destructible open-world maps, co-op squad invites, evolving monsters, and weapon customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

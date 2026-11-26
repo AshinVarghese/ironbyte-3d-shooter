@@ -1,0 +1,1046 @@
+{
+  "profiles": {
+    "KESTREL": {
+      "callsign": "KESTREL",
+      "rp": 2340,
+      "tier": "DIAMOND",
+      "ironCredits": 150,
+      "unlockedWeapons": [
+        "carbine",
+        "shotgun",
+        "marksman",
+        "pistol"
+      ],
+      "loadout": [
+        "carbine",
+        "shotgun",
+        "marksman",
+        "pistol"
+      ],
+      "unlockedSkins": [
+        "standard"
+      ],
+      "equippedSkins": {},
+      "skills": {},
+      "matches": 34,
+      "wins": 19,
+      "kills": 542,
+      "deaths": 268,
+      "headshots": 184,
+      "shotsFired": 4120,
+      "shotsHit": 1689,
+      "blocksDestroyed": 312,
+      "bestStreak": 11,
+      "highestWave": 1,
+      "dailyBestWave": 0,
+      "lastPlayed": 1795518484077
+    },
+    "VULCAN": {
+      "callsign": "VULCAN",
+      "rp": 1920,
+      "tier": "PLATINUM",
+      "ironCredits": 150,
+      "unlockedWeapons": [
+        "carbine",
+        "shotgun",
+        "marksman",
+        "pistol"
+      ],
+      "loadout": [
+        "carbine",
+        "shotgun",
+        "marksman",
+        "pistol"
+      ],
+      "unlockedSkins": [
+        "standard"
+      ],
+      "equippedSkins": {},
+      "skills": {},
+      "matches": 28,
+      "wins": 13,
+      "kills": 418,
+      "deaths": 249,
+      "headshots": 112,
+      "shotsFired": 3680,
+      "shotsHit": 1362,
+      "blocksDestroyed": 486,
+      "bestStreak": 9,
+      "highestWave": 1,
+      "dailyBestWave": 0,
+      "lastPlayed": 1795515064077
+    },
+    "COBALT": {
+      "callsign": "COBALT",
+      "rp": 1580,
+      "tier": "GOLD",
+      "ironCredits": 150,
+      "unlockedWeapons": [
+        "carbine",
+        "shotgun",
+        "marksman",
+        "pistol"
+      ],
+      "loadout": [
+        "carbine",
+        "shotgun",
+        "marksman",
+        "pistol"
+      ],
+      "unlockedSkins": [
+        "standard"
+      ],
+      "equippedSkins": {},
+      "skills": {},
+      "matches": 21,
+      "wins": 8,
+      "kills": 294,
+      "deaths": 221,
+      "headshots": 96,
+      "shotsFired": 2740,
+      "shotsHit": 959,
+      "blocksDestroyed": 214,
+      "bestStreak": 7,
+      "highestWave": 1,
+      "dailyBestWave": 0,
+      "lastPlayed": 1795509964077
+    },
+    "BRICKWORK": {
+      "callsign": "BRICKWORK",
+      "rp": 1210,
+      "tier": "SILVER",
+      "ironCredits": 150,
+      "unlockedWeapons": [
+        "carbine",
+        "shotgun",
+        "marksman",
+        "pistol"
+      ],
+      "loadout": [
+        "carbine",
+        "shotgun",
+        "marksman",
+        "pistol"
+      ],
+      "unlockedSkins": [
+        "standard"
+      ],
+      "equippedSkins": {},
+      "skills": {},
+      "matches": 15,
+      "wins": 4,
+      "kills": 186,
+      "deaths": 174,
+      "headshots": 41,
+      "shotsFired": 1920,
+      "shotsHit": 614,
+      "blocksDestroyed": 390,
+      "bestStreak": 6,
+      "highestWave": 1,
+      "dailyBestWave": 0,
+      "lastPlayed": 1795495564077
+    },
+    "STRIKER_73": {
+      "callsign": "STRIKER_73",
+      "rp": 1184,
+      "tier": "SILVER",
+      "ironCredits": 150,
+      "unlockedWeapons": [
+        "carbine",
+        "shotgun",
+        "marksman",
+        "pistol"
+      ],
+      "loadout": [
+        "carbine",
+        "shotgun",
+        "marksman",
+        "pistol"
+      ],
+      "unlockedSkins": [
+        "standard"
+      ],
+      "equippedSkins": {},
+      "skills": {},
+      "matches": 6,
+      "wins": 3,
+      "kills": 86,
+      "deaths": 50,
+      "headshots": 44,
+      "shotsFired": 956,
+      "shotsHit": 180,
+      "blocksDestroyed": 175,
+      "bestStreak": 9,
+      "highestWave": 1,
+      "dailyBestWave": 0,
+      "lastPlayed": 1795523416336
+    },
+    "AS": {
+      "callsign": "AS",
+      "rp": 1000,
+      "tier": "SILVER",
+      "ironCredits": 150,
+      "unlockedWeapons": [
+        "carbine",
+        "shotgun",
+        "marksman",
+        "pistol"
+      ],
+      "loadout": [
+        "carbine",
+        "shotgun",
+        "marksman",
+        "pistol"
+      ],
+      "unlockedSkins": [
+        "standard"
+      ],
+      "equippedSkins": {},
+      "skills": {},
+      "matches": 0,
+      "wins": 0,
+      "kills": 0,
+      "deaths": 0,
+      "headshots": 0,
+      "shotsFired": 0,
+      "shotsHit": 0,
+      "blocksDestroyed": 0,
+      "bestStreak": 0,
+      "highestWave": 1,
+      "dailyBestWave": 0,
+      "lastPlayed": 1795523610637
+    },
+    "ASHI": {
+      "callsign": "ASHI",
+      "rp": 1000,
+      "tier": "SILVER",
+      "ironCredits": 150,
+      "unlockedWeapons": [
+        "carbine",
+        "shotgun",
+        "marksman",
+        "pistol"
+      ],
+      "loadout": [
+        "carbine",
+        "shotgun",
+        "marksman",
+        "pistol"
+      ],
+      "unlockedSkins": [
+        "standard"
+      ],
+      "equippedSkins": {},
+      "skills": {},
+      "matches": 0,
+      "wins": 0,
+      "kills": 0,
+      "deaths": 0,
+      "headshots": 0,
+      "shotsFired": 0,
+      "shotsHit": 0,
+      "blocksDestroyed": 0,
+      "bestStreak": 0,
+      "highestWave": 1,
+      "dailyBestWave": 0,
+      "lastPlayed": 1795523611696
+    },
+    "ASHIN": {
+      "callsign": "ASHIN",
+      "rp": 1214,
+      "tier": "SILVER",
+      "ironCredits": 280,
+      "unlockedWeapons": [
+        "carbine",
+        "shotgun",
+        "marksman",
+        "pistol"
+      ],
+      "loadout": [
+        "carbine",
+        "shotgun",
+        "marksman",
+        "pistol"
+      ],
+      "unlockedSkins": [
+        "standard",
+        "crimson_slayer"
+      ],
+      "equippedSkins": {
+        "carbine": "crimson_slayer"
+      },
+      "skills": {},
+      "matches": 6,
+      "wins": 4,
+      "kills": 154,
+      "deaths": 6,
+      "headshots": 45,
+      "shotsFired": 1085,
+      "shotsHit": 424,
+      "blocksDestroyed": 26,
+      "bestStreak": 57,
+      "highestWave": 5,
+      "dailyBestWave": 0,
+      "lastPlayed": 1795587425994
+    },
+    "SMOKE": {
+      "callsign": "SMOKE",
+      "rp": 1000,
+      "tier": "SILVER",
+      "ironCredits": 150,
+      "unlockedWeapons": [
+        "carbine",
+        "shotgun",
+        "marksman",
+        "pistol"
+      ],
+      "loadout": [
+        "carbine",
+        "shotgun",
+        "marksman",
+        "pistol"
+      ],
+      "unlockedSkins": [
+        "standard"
+      ],
+      "equippedSkins": {},
+      "skills": {},
+      "matches": 0,
+      "wins": 0,
+      "kills": 0,
+      "deaths": 0,
+      "headshots": 0,
+      "shotsFired": 0,
+      "shotsHit": 0,
+      "blocksDestroyed": 0,
+      "bestStreak": 0,
+      "highestWave": 1,
+      "dailyBestWave": 0,
+      "lastPlayed": 1795523758339
+    }
+  },
+  "matches": [
+    {
+      "id": "m_1795587425994_492",
+      "timestamp": 1795587425994,
+      "roomId": "CITADEL-1",
+      "biome": "dust",
+      "isDaily": false,
+      "winnerCallsign": "ASHIN",
+      "waveReached": 1,
+      "durationSec": 24,
+      "participants": [
+        {
+          "callsign": "ASHIN",
+          "isBot": false,
+          "kills": 0,
+          "deaths": 1,
+          "headshots": 0,
+          "blocksDestroyed": 0,
+          "accuracy": 0,
+          "placement": 1,
+          "rpDelta": -8
+        }
+      ]
+    },
+    {
+      "id": "m_1795587391150_320",
+      "timestamp": 1795587391150,
+      "roomId": "CITADEL-1",
+      "biome": "dust",
+      "isDaily": false,
+      "winnerCallsign": "ASHIN",
+      "waveReached": 4,
+      "durationSec": 167,
+      "participants": [
+        {
+          "callsign": "ASHIN",
+          "isBot": false,
+          "kills": 39,
+          "deaths": 1,
+          "headshots": 16,
+          "blocksDestroyed": 5,
+          "accuracy": 39,
+          "placement": 1,
+          "rpDelta": 49
+        }
+      ]
+    },
+    {
+      "id": "m_1795527215832_v8cj",
+      "timestamp": 1795527215832,
+      "roomId": "CITADEL-1",
+      "winnerCallsign": "ASHIN",
+      "waveReached": 4,
+      "durationSec": 146,
+      "participants": [
+        {
+          "callsign": "ASHIN",
+          "isBot": false,
+          "kills": 32,
+          "deaths": 1,
+          "headshots": 10,
+          "blocksDestroyed": 3,
+          "accuracy": 41,
+          "placement": 1,
+          "rpDelta": 51
+        },
+        {
+          "callsign": "WARDEN",
+          "isBot": true,
+          "kills": 29,
+          "deaths": 0,
+          "headshots": 5,
+          "blocksDestroyed": 0,
+          "accuracy": 70,
+          "placement": 2,
+          "rpDelta": 42
+        },
+        {
+          "callsign": "BASTION",
+          "isBot": true,
+          "kills": 10,
+          "deaths": 0,
+          "headshots": 1,
+          "blocksDestroyed": 0,
+          "accuracy": 77,
+          "placement": 3,
+          "rpDelta": 32
+        }
+      ]
+    },
+    {
+      "id": "m_1795526673199_85dv",
+      "timestamp": 1795526673199,
+      "roomId": "CITADEL-1",
+      "winnerCallsign": "WARDEN",
+      "waveReached": 2,
+      "durationSec": 57,
+      "participants": [
+        {
+          "callsign": "WARDEN",
+          "isBot": true,
+          "kills": 11,
+          "deaths": 0,
+          "headshots": 1,
+          "blocksDestroyed": 0,
+          "accuracy": 76,
+          "placement": 1,
+          "rpDelta": 22
+        },
+        {
+          "callsign": "ASHIN",
+          "isBot": false,
+          "kills": 4,
+          "deaths": 1,
+          "headshots": 3,
+          "blocksDestroyed": 0,
+          "accuracy": 39,
+          "placement": 2,
+          "rpDelta": 14
+        },
+        {
+          "callsign": "BASTION",
+          "isBot": true,
+          "kills": 4,
+          "deaths": 0,
+          "headshots": 0,
+          "blocksDestroyed": 0,
+          "accuracy": 69,
+          "placement": 3,
+          "rpDelta": 13
+        }
+      ]
+    },
+    {
+      "id": "m_1795526603723_0dh9",
+      "timestamp": 1795526603723,
+      "roomId": "CITADEL-1",
+      "winnerCallsign": "WARDEN",
+      "waveReached": 4,
+      "durationSec": 143,
+      "participants": [
+        {
+          "callsign": "WARDEN",
+          "isBot": true,
+          "kills": 28,
+          "deaths": 0,
+          "headshots": 5,
+          "blocksDestroyed": 0,
+          "accuracy": 74,
+          "placement": 1,
+          "rpDelta": 47
+        },
+        {
+          "callsign": "ASHIN",
+          "isBot": false,
+          "kills": 22,
+          "deaths": 1,
+          "headshots": 8,
+          "blocksDestroyed": 5,
+          "accuracy": 35,
+          "placement": 2,
+          "rpDelta": 39
+        },
+        {
+          "callsign": "BASTION",
+          "isBot": true,
+          "kills": 9,
+          "deaths": 2,
+          "headshots": 2,
+          "blocksDestroyed": 0,
+          "accuracy": 67,
+          "placement": 3,
+          "rpDelta": 32
+        }
+      ]
+    },
+    {
+      "id": "m_1795526447753_qqpj",
+      "timestamp": 1795526447753,
+      "roomId": "CITADEL-1",
+      "winnerCallsign": "ASHIN",
+      "waveReached": 5,
+      "durationSec": 220,
+      "participants": [
+        {
+          "callsign": "ASHIN",
+          "isBot": false,
+          "kills": 57,
+          "deaths": 1,
+          "headshots": 8,
+          "blocksDestroyed": 13,
+          "accuracy": 41,
+          "placement": 1,
+          "rpDelta": 69
+        },
+        {
+          "callsign": "WARDEN",
+          "isBot": true,
+          "kills": 24,
+          "deaths": 0,
+          "headshots": 3,
+          "blocksDestroyed": 0,
+          "accuracy": 71,
+          "placement": 2,
+          "rpDelta": 47
+        },
+        {
+          "callsign": "BASTION",
+          "isBot": true,
+          "kills": 11,
+          "deaths": 0,
+          "headshots": 2,
+          "blocksDestroyed": 0,
+          "accuracy": 71,
+          "placement": 3,
+          "rpDelta": 40
+        }
+      ]
+    },
+    {
+      "id": "m_1795523416336_6nfw",
+      "timestamp": 1795523416336,
+      "roomId": "ARENA-ALPHA",
+      "winnerCallsign": "GRIT",
+      "durationSec": 184,
+      "participants": [
+        {
+          "callsign": "GRIT",
+          "isBot": true,
+          "kills": 15,
+          "deaths": 7,
+          "headshots": 4,
+          "blocksDestroyed": 2,
+          "accuracy": 39,
+          "placement": 1,
+          "rpDelta": 42
+        },
+        {
+          "callsign": "VEX",
+          "isBot": true,
+          "kills": 14,
+          "deaths": 12,
+          "headshots": 1,
+          "blocksDestroyed": 4,
+          "accuracy": 37,
+          "placement": 2,
+          "rpDelta": 20
+        },
+        {
+          "callsign": "STRIKER_73",
+          "isBot": false,
+          "kills": 13,
+          "deaths": 11,
+          "headshots": 7,
+          "blocksDestroyed": 20,
+          "accuracy": 19,
+          "placement": 3,
+          "rpDelta": 19
+        },
+        {
+          "callsign": "ROOK",
+          "isBot": true,
+          "kills": 10,
+          "deaths": 12,
+          "headshots": 1,
+          "blocksDestroyed": 5,
+          "accuracy": 40,
+          "placement": 4,
+          "rpDelta": -10
+        },
+        {
+          "callsign": "ANVIL",
+          "isBot": true,
+          "kills": 8,
+          "deaths": 13,
+          "headshots": 2,
+          "blocksDestroyed": 2,
+          "accuracy": 36,
+          "placement": 5,
+          "rpDelta": -14
+        },
+        {
+          "callsign": "SHARD",
+          "isBot": true,
+          "kills": 7,
+          "deaths": 12,
+          "headshots": 1,
+          "blocksDestroyed": 1,
+          "accuracy": 41,
+          "placement": 6,
+          "rpDelta": -15
+        }
+      ]
+    },
+    {
+      "id": "m_1795523222649_7yig",
+      "timestamp": 1795523222649,
+      "roomId": "ARENA-ALPHA",
+      "winnerCallsign": "STRIKER_73",
+      "durationSec": 184,
+      "participants": [
+        {
+          "callsign": "STRIKER_73",
+          "isBot": false,
+          "kills": 13,
+          "deaths": 6,
+          "headshots": 4,
+          "blocksDestroyed": 21,
+          "accuracy": 23,
+          "placement": 1,
+          "rpDelta": 46
+        },
+        {
+          "callsign": "GRIT",
+          "isBot": true,
+          "kills": 12,
+          "deaths": 11,
+          "headshots": 2,
+          "blocksDestroyed": 2,
+          "accuracy": 29,
+          "placement": 2,
+          "rpDelta": 18
+        },
+        {
+          "callsign": "VEX",
+          "isBot": true,
+          "kills": 11,
+          "deaths": 12,
+          "headshots": 3,
+          "blocksDestroyed": 3,
+          "accuracy": 38,
+          "placement": 3,
+          "rpDelta": 7
+        },
+        {
+          "callsign": "ROOK",
+          "isBot": true,
+          "kills": 10,
+          "deaths": 11,
+          "headshots": 1,
+          "blocksDestroyed": 5,
+          "accuracy": 35,
+          "placement": 4,
+          "rpDelta": -8
+        },
+        {
+          "callsign": "SHARD",
+          "isBot": true,
+          "kills": 9,
+          "deaths": 9,
+          "headshots": 2,
+          "blocksDestroyed": 4,
+          "accuracy": 34,
+          "placement": 5,
+          "rpDelta": -6
+        },
+        {
+          "callsign": "ANVIL",
+          "isBot": true,
+          "kills": 6,
+          "deaths": 12,
+          "headshots": 0,
+          "blocksDestroyed": 2,
+          "accuracy": 40,
+          "placement": 6,
+          "rpDelta": -16
+        }
+      ]
+    },
+    {
+      "id": "m_1795522331070_67bn",
+      "timestamp": 1795522331070,
+      "roomId": "ARENA-ALPHA",
+      "winnerCallsign": "STRIKER_73",
+      "durationSec": 185,
+      "participants": [
+        {
+          "callsign": "STRIKER_73",
+          "isBot": false,
+          "kills": 19,
+          "deaths": 10,
+          "headshots": 11,
+          "blocksDestroyed": 31,
+          "accuracy": 21,
+          "placement": 1,
+          "rpDelta": 48
+        },
+        {
+          "callsign": "GRIT",
+          "isBot": true,
+          "kills": 15,
+          "deaths": 14,
+          "headshots": 3,
+          "blocksDestroyed": 0,
+          "accuracy": 35,
+          "placement": 2,
+          "rpDelta": 19
+        },
+        {
+          "callsign": "ROOK",
+          "isBot": true,
+          "kills": 14,
+          "deaths": 10,
+          "headshots": 1,
+          "blocksDestroyed": 2,
+          "accuracy": 31,
+          "placement": 3,
+          "rpDelta": 12
+        },
+        {
+          "callsign": "VEX",
+          "isBot": true,
+          "kills": 13,
+          "deaths": 13,
+          "headshots": 4,
+          "blocksDestroyed": 3,
+          "accuracy": 35,
+          "placement": 4,
+          "rpDelta": -5
+        },
+        {
+          "callsign": "SHARD",
+          "isBot": true,
+          "kills": 8,
+          "deaths": 13,
+          "headshots": 1,
+          "blocksDestroyed": 4,
+          "accuracy": 40,
+          "placement": 5,
+          "rpDelta": -14
+        },
+        {
+          "callsign": "ANVIL",
+          "isBot": true,
+          "kills": 5,
+          "deaths": 14,
+          "headshots": 0,
+          "blocksDestroyed": 2,
+          "accuracy": 38,
+          "placement": 6,
+          "rpDelta": -21
+        }
+      ]
+    },
+    {
+      "id": "m_1795521991705_az2n",
+      "timestamp": 1795521991705,
+      "roomId": "ARENA-ALPHA",
+      "winnerCallsign": "VEX",
+      "durationSec": 183,
+      "participants": [
+        {
+          "callsign": "VEX",
+          "isBot": true,
+          "kills": 16,
+          "deaths": 12,
+          "headshots": 6,
+          "blocksDestroyed": 3,
+          "accuracy": 37,
+          "placement": 1,
+          "rpDelta": 38
+        },
+        {
+          "callsign": "ROOK",
+          "isBot": true,
+          "kills": 14,
+          "deaths": 10,
+          "headshots": 1,
+          "blocksDestroyed": 1,
+          "accuracy": 30,
+          "placement": 2,
+          "rpDelta": 22
+        },
+        {
+          "callsign": "STRIKER_73",
+          "isBot": false,
+          "kills": 13,
+          "deaths": 8,
+          "headshots": 7,
+          "blocksDestroyed": 43,
+          "accuracy": 19,
+          "placement": 3,
+          "rpDelta": 24
+        },
+        {
+          "callsign": "GRIT",
+          "isBot": true,
+          "kills": 9,
+          "deaths": 12,
+          "headshots": 3,
+          "blocksDestroyed": 8,
+          "accuracy": 32,
+          "placement": 4,
+          "rpDelta": -8
+        },
+        {
+          "callsign": "ANVIL",
+          "isBot": true,
+          "kills": 7,
+          "deaths": 10,
+          "headshots": 4,
+          "blocksDestroyed": 1,
+          "accuracy": 32,
+          "placement": 5,
+          "rpDelta": -9
+        },
+        {
+          "callsign": "SHARD",
+          "isBot": true,
+          "kills": 6,
+          "deaths": 14,
+          "headshots": 0,
+          "blocksDestroyed": 2,
+          "accuracy": 26,
+          "placement": 6,
+          "rpDelta": -19
+        }
+      ]
+    },
+    {
+      "id": "m_1795521521255_qk75",
+      "timestamp": 1795521521255,
+      "roomId": "ARENA-ALPHA",
+      "winnerCallsign": "VEX",
+      "durationSec": 183,
+      "participants": [
+        {
+          "callsign": "VEX",
+          "isBot": true,
+          "kills": 17,
+          "deaths": 9,
+          "headshots": 3,
+          "blocksDestroyed": 3,
+          "accuracy": 38,
+          "placement": 1,
+          "rpDelta": 41
+        },
+        {
+          "callsign": "ROOK",
+          "isBot": true,
+          "kills": 13,
+          "deaths": 9,
+          "headshots": 0,
+          "blocksDestroyed": 5,
+          "accuracy": 35,
+          "placement": 2,
+          "rpDelta": 23
+        },
+        {
+          "callsign": "GRIT",
+          "isBot": true,
+          "kills": 11,
+          "deaths": 10,
+          "headshots": 3,
+          "blocksDestroyed": 3,
+          "accuracy": 36,
+          "placement": 3,
+          "rpDelta": 9
+        },
+        {
+          "callsign": "STRIKER_73",
+          "isBot": false,
+          "kills": 8,
+          "deaths": 9,
+          "headshots": 4,
+          "blocksDestroyed": 20,
+          "accuracy": 10,
+          "placement": 4,
+          "rpDelta": -1
+        },
+        {
+          "callsign": "SHARD",
+          "isBot": true,
+          "kills": 8,
+          "deaths": 13,
+          "headshots": 3,
+          "blocksDestroyed": 3,
+          "accuracy": 37,
+          "placement": 5,
+          "rpDelta": -13
+        },
+        {
+          "callsign": "ANVIL",
+          "isBot": true,
+          "kills": 5,
+          "deaths": 12,
+          "headshots": 2,
+          "blocksDestroyed": 2,
+          "accuracy": 33,
+          "placement": 6,
+          "rpDelta": -17
+        }
+      ]
+    },
+    {
+      "id": "m_1795520991973_52to",
+      "timestamp": 1795520991973,
+      "roomId": "ARENA-ALPHA",
+      "winnerCallsign": "STRIKER_73",
+      "durationSec": 182,
+      "participants": [
+        {
+          "callsign": "STRIKER_73",
+          "isBot": false,
+          "kills": 20,
+          "deaths": 6,
+          "headshots": 11,
+          "blocksDestroyed": 40,
+          "accuracy": 22,
+          "placement": 1,
+          "rpDelta": 48
+        },
+        {
+          "callsign": "GRIT",
+          "isBot": true,
+          "kills": 16,
+          "deaths": 10,
+          "headshots": 2,
+          "blocksDestroyed": 1,
+          "accuracy": 36,
+          "placement": 2,
+          "rpDelta": 25
+        },
+        {
+          "callsign": "VEX",
+          "isBot": true,
+          "kills": 16,
+          "deaths": 11,
+          "headshots": 4,
+          "blocksDestroyed": 3,
+          "accuracy": 36,
+          "placement": 3,
+          "rpDelta": 16
+        },
+        {
+          "callsign": "ROOK",
+          "isBot": true,
+          "kills": 12,
+          "deaths": 15,
+          "headshots": 1,
+          "blocksDestroyed": 6,
+          "accuracy": 39,
+          "placement": 4,
+          "rpDelta": -11
+        },
+        {
+          "callsign": "ANVIL",
+          "isBot": true,
+          "kills": 7,
+          "deaths": 17,
+          "headshots": 3,
+          "blocksDestroyed": 0,
+          "accuracy": 37,
+          "placement": 5,
+          "rpDelta": -20
+        },
+        {
+          "callsign": "SHARD",
+          "isBot": true,
+          "kills": 4,
+          "deaths": 16,
+          "headshots": 1,
+          "blocksDestroyed": 5,
+          "accuracy": 32,
+          "placement": 6,
+          "rpDelta": -22
+        }
+      ]
+    },
+    {
+      "id": "m_seed_1",
+      "timestamp": 1795518484077,
+      "roomId": "ARENA-ALPHA",
+      "winnerCallsign": "KESTREL",
+      "durationSec": 164,
+      "participants": [
+        {
+          "callsign": "KESTREL",
+          "isBot": false,
+          "kills": 20,
+          "deaths": 8,
+          "headshots": 8,
+          "blocksDestroyed": 16,
+          "accuracy": 43,
+          "placement": 1,
+          "rpDelta": 34
+        },
+        {
+          "callsign": "VULCAN",
+          "isBot": false,
+          "kills": 16,
+          "deaths": 11,
+          "headshots": 4,
+          "blocksDestroyed": 29,
+          "accuracy": 38,
+          "placement": 2,
+          "rpDelta": 18
+        },
+        {
+          "callsign": "COBALT",
+          "isBot": false,
+          "kills": 12,
+          "deaths": 13,
+          "headshots": 5,
+          "blocksDestroyed": 11,
+          "accuracy": 35,
+          "placement": 3,
+          "rpDelta": 4
+        },
+        {
+          "callsign": "BRICKWORK",
+          "isBot": false,
+          "kills": 9,
+          "deaths": 15,
+          "headshots": 2,
+          "blocksDestroyed": 31,
+          "accuracy": 31,
+          "placement": 4,
+          "rpDelta": -10
+        }
+      ]
+    }
+  ],
+  "dailyRuns": []
+}
